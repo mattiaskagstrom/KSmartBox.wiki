@@ -21,4 +21,13 @@ https://github.com/mattiaskagstrom/KSmartBox/blob/main/Firmwares/Volvo/How%20to%
 
 XC70:
 Firmware 2.0.3: https://github.com/mattiaskagstrom/KSmartBox/tree/main/Firmwares/Volvo/2014-/XC70/FW2.0.3
+Known issues:
+Seat heating is not showing up
+Parking sensor overlay not showing up
+Night/day mode is selected if rear lights are on or not (in Sweden, rear light are always on when lights are set to "auto"
+
+Day/Night modes:
+![image](https://user-images.githubusercontent.com/3661126/204107420-3ad9b3d6-8a80-436b-8745-3309f55598a5.png)
+
+
 
